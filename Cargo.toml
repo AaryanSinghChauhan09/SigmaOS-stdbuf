@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-stdbuf"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "stdbuf(1)-compatible stdio buffering setup"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "stdbuf"
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "stdbuf"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+pretty_assertions = "1.4"

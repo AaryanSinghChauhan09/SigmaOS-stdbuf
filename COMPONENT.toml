@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-stdbuf"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "stdbuf(1)-compatible stdio buffering setup"
+upstream = []
+
+[contract]
+provides = ["stdbuf"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
