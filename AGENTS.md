@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - stdbuf(1)-compatible stdio buffering setup
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-stdbuf-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
