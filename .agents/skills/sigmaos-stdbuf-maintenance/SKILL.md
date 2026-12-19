@@ -1,6 +1,6 @@
 ---
 name: sigmaos-stdbuf-maintenance
-description: Maintain SigmaOS-stdbuf (system): stdbuf(1)-compatible stdio buffering setup
+description: "Maintain SigmaOS-stdbuf (system): stdbuf(1)-compatible stdio buffering setup"
 ---
 
 # SigmaOS-stdbuf Maintenance & Parity Skill
