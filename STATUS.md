@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  stdbuf
+- Provides:  `stdbuf`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
