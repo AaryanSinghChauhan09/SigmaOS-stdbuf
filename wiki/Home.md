@@ -17,7 +17,7 @@ One crate builds **two artifacts**:
   lib name `stdbuf`) — the preloaded shared object. Its
   `.init_array` constructor reads `_STDBUF_E/_I/_O` (in that order)
   and calls `setvbuf` with a malloc'd buffer for `_IOFBF`, or
-  `_IOLBF`/`_IONBF` for `L`/`0` modes — a faithful port of
+  `_IOLBF`/`_IONBF` for `L`/`0` modes — SigmaOS-native implementation of
   `src/libstdbuf.c`.
 
 Supported surface:
